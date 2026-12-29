@@ -1,29 +1,148 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Okta Pratama</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-    h1 { margin-bottom: 0; color: #0b4f6c; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Okta Pratama | Energy Risk &amp; Strategy</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d0d0d;--teal:#b00d23;--copper:#c9a24b;--mist:#f5f5f5;--ink:#1d2733}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.65 'Public Sans',Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.big{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.15}
+h1{font-size:clamp(2.4rem,5.5vw,4.2rem)}
+h2{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:20px}
+h3{font-size:1.35rem;margin-bottom:10px}
+a{color:var(--teal)}
+a:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+section{padding:80px 0}
+nav{border-bottom:1px solid #c9a24b}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:20px;padding-bottom:20px}
+nav a{color:var(--navy);text-decoration:none;margin-right:22px;font-size:.95rem}
+nav .brand{font:500 1.4rem Newsreader,Georgia,serif}
+.hero{background:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:56px;align-items:center}
+.hero p{margin:24px 0 32px;max-width:52ch;color:#e6e6e6}
+.btn{display:inline-block;padding:13px 24px;background:#fff;color:var(--navy);text-decoration:none;font-weight:600;margin:0 12px 10px 0}
+.btn.line{background:none;color:#fff;border:1px solid #c9a24b}
+svg{width:100%;height:auto}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+.facts div{border-top:3px solid var(--teal);padding-top:14px}
+.big{font-size:2.4rem;color:var(--navy);display:block}
+.mist{background:var(--mist)}
+.study{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 40px;padding:30px 0;border-top:1px solid #d6c28e}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.dark{background:#b00d23;color:#fff}
+.dark a{color:#fff}
+footer{background:var(--navy);color:#e6e6e6;padding:48px 0;font-size:.95rem}
+footer a{color:#fff}
+
+nav{position:sticky;top:0;z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(8px)}
+section,footer{scroll-margin-top:90px}
+.hero{background:#0d0d0d}
+.hero section{padding:96px 0}
+.sim{border:1px solid #c9a24b;padding:22px;background:#181818}
+canvas{width:100%;height:260px;display:block}
+.sim label{display:block;margin-top:14px;font-size:.9rem}
+.sim input{width:100%;accent-color:#c9a24b}
+.sim p{margin:10px 0 0;font-size:.9rem}
+details{border-top:1px solid #d6c28e;padding:24px 0}
+summary{cursor:pointer;font:500 1.5rem Newsreader,Georgia,serif;color:var(--navy)}
+summary:focus-visible{outline:3px solid var(--copper)}
+details>p{max-width:70ch;margin-top:12px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:22px}
+.nums div{background:var(--mist);padding:20px}
+.support{background:var(--mist)}
+.support .btn{background:var(--copper);color:#fff}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.grid>*{min-width:0}nav{position:static}}
+.sim button{background:none;color:#fff;border:1px solid #c9a24b;padding:8px 14px;margin:0 6px 8px 0;cursor:pointer;font:inherit}
+.sim button[aria-pressed=true]{background:#fff;color:#0d0d0d}
+.bar{margin-top:16px;font-size:.9rem}.bar i{display:block;height:14px;background:#c9a24b;margin-top:4px}
+.hero{border-bottom:6px solid #b00d23}
+.facts div{border-top-color:#c9a24b}
+h2::after{content:"";display:block;width:56px;height:3px;background:#c9a24b;margin-top:12px}
+.btn{background:#b00d23;color:#fff}
+.support .btn{background:#0d0d0d;color:#fff}
+.sim button[aria-pressed=true]{background:#c9a24b;color:#0d0d0d}
+footer{border-top:6px solid #c9a24b}
+footer a{color:#c9a24b}
+</style>
 </head>
 <body>
-  <h1>Okta Pratama</h1>
-  <p><strong>Energy Risk &amp; Strategy</strong></p>
+<nav><div class="wrap">
+  <a class="brand" href="#">Okta Pratama</a>
+  <div><a href="#tentang">Tentang</a><a href="#keahlian">Keahlian</a><a href="#kajian">Kajian</a><a href="#digital">Proyek digital</a><a href="#kontak">Kontak</a></div>
+</div></nav>
 
-  <h2>Tentang</h2>
-  <p>Praktisi manajemen risiko dengan minat pada ketahanan energi, strategi, dan inovasi.</p>
+<header class="hero"><section><div class="wrap grid">
+  <div>
+    <h1>Keputusan energi yang lebih jernih di tengah ketidakpastian</h1>
+    <p>Kajian dan gagasan seputar risiko, strategi, dan ketahanan energi Indonesia, berbasis data dan pemahaman lapangan.</p>
+    <a class="btn" href="#kajian">Baca kajian</a><a class="btn line" href="#kontak">Hubungi saya</a>
+  </div>
+  <div class="sim">
+    <button data-k="0">Listrik</button><button data-k="1">LNG</button><button data-k="2">Batu bara</button>
+    <div id="chart" aria-live="polite"></div>
+  </div>
+</div></section></header>
 
+<section id="tentang"><div class="wrap">
+  <div class="grid" style="align-items:start;margin-bottom:56px">
+    <h2>Dari audit internal ke manajemen risiko energi</h2>
+    <p>Saya praktisi manajemen risiko dengan latar audit internal dan Magister Manajemen (Strategy and Execution) dari BINUS. Minat saya ada pada pertemuan antara risiko, strategi, energi, dan inovasi.</p>
+  </div>
+  <div class="facts">
+    <div><span class="big">5+ tahun</span>Manajemen risiko</div>
+    <div><span class="big">5+ tahun</span>Audit internal</div>
+    <div><span class="big">CPRM, QRMO, CERA</span>Sertifikasi profesional</div>
+  </div>
+</div></section>
+
+<section id="keahlian" class="mist"><div class="wrap">
   <h2>Keahlian</h2>
-  <ul>
-    <li>Manajemen risiko dan pemodelan</li>
-    <li>Analisis skenario dan simulasi Monte Carlo</li>
-    <li>Strategi dan ketahanan energi</li>
-  </ul>
+  <div class="tools">
+    <div><h3>Risiko dan pemodelan</h3><p>Kuantifikasi risiko, simulasi Monte Carlo, dan analisis skenario.</p></div>
+    <div><h3>Strategi energi</h3><p>Ketahanan pasokan, infrastruktur gas dan LNG, serta transisi energi.</p></div>
+    <div><h3>Ketahanan operasional</h3><p>Business continuity, HAZOP, dan penilaian risiko aset.</p></div>
+  </div>
+</div></section>
 
-  <h2>Kontak</h2>
-  <p><a href="https://www.linkedin.com/in/okta-pratama-12545391/">LinkedIn</a></p>
+<section id="kajian"><div class="wrap"><h2>Kajian independen</h2><p style="margin-bottom:28px">Klik judul untuk melihat intisarinya.</p><details open><summary>Indonesia’s LNG Dilemma: Energy Security at What Cost?</summary><p>LNG dapat memperkuat ketahanan energi, tetapi tanpa perencanaan berisiko menjadi infrastruktur kurang termanfaatkan.</p><div class="nums"><div><span class="big">12,63–14,33 juta ton</span>Skenario kebutuhan LNG domestik 2034</div><div><span class="big">5,88 juta ton</span>Simulasi kesenjangan kapasitas 2034 tanpa tambahan infrastruktur</div><div><span class="big">0,87–2,76 juta kL</span>Potensi BBM tergantikan per tahun</div></div><div class="nums"><div><span class="big">+US$133 juta / −US$67 juta</span>Simulasi NPV per 100 ribu kL/tahun: kasus dasar dan stres</div></div></details><details><summary>The Hidden Cost of Energy Security</summary><p>Pembangkitan termurah belum tentu menghasilkan sistem termurah. Keandalan punya nilai ekonomi, dan transisi energi membutuhkan investasi pada fleksibilitas.</p><div class="nums"><div><span class="big">73,8%</span>Porsi bahan bakar dan listrik beli dalam beban usaha PLN 2025</div><div><span class="big">17,02 vs 2,58 jam</span>SAIDI 2025 luar Jawa dibanding Jawa</div><div><span class="big">15,9%</span>Margin daya Jawa–Bali 2028 pada skenario stres gabungan (hipotetis)</div></div><p><a href="hidden-cost.pdf">Unduh kajian (PDF)</a></p></details><details><summary>Keeping the Lights On While Cutting Coal</summary><p>Mengurangi batu bara juga soal kesiapan jaringan, kontrak listrik, pembiayaan, pembangkit captive, dan dampak sosial-ekonomi.</p><div class="nums"><div><span class="big">65,8%</span>Porsi batu bara dalam pasokan PLN 2025</div><div><span class="big">±92%</span>Kapasitas kontrak PLTU IPP yang dirinci berakhir setelah 2040</div><div><span class="big">134 TWh</span>Listrik batu bara captive 2025</div></div><p><a href="coal-phase-down.pdf">Unduh kajian (PDF)</a></p></details><details><summary>Bisakah dunia lepas dari Selat Hormuz?</summary><p>Ulasan independen atas Low Hormuz Case dalam IEA World Energy Outlook 2026. Ini kasus uji untuk 2035, bukan prediksi.</p><div class="nums"><div><span class="big">20 → ±2 juta</span>Barel minyak per hari lewat Hormuz, jika semua asumsi terlaksana</div><div><span class="big">±230 miliar m³</span>Potensi defisit gas 2035 bila permintaan lebih tinggi (skenario CPS)</div></div></details><p><a href="https://www.linkedin.com/in/okta-pratama-12545391/">Lihat publikasi lengkap di LinkedIn</a></p></div></section>
+
+<section id="digital" class="dark"><div class="wrap">
+  <h2>Proyek digital</h2>
+  <div class="tools">
+    <div><h3>Kalkulator listrik rumah</h3><p>Estimasi tagihan atau token dan simulasi beban daya.</p><a href="https://lnkd.in/gsPXMG7U">Coba kalkulator</a></div>
+    <div><h3>Simulasi pasokan gas</h3><p>Prototipe eksploratif skenario gangguan, tanpa data operasi aktual.</p><a href="https://lnkd.in/gevdhn3W">Lihat simulasi</a></div>
+    <div><h3>Agentic RAG Risk Reviewer</h3><p>Prototipe AI untuk menelaah dokumen proyek dan menyusun analisis risiko.</p></div><div><h3>Simulasi risiko ketenagalistrikan</h3><p>Simulasi manajemen risiko strategis dengan studi kasus PT Nusantara Energi Listrik.</p><a href="https://sites.google.com/view/manajemen-risiko-ketenagalistr/full-page-embed" target="_blank" rel="noopener">Buka simulasi</a></div><div><h3>Simulasi risiko teknologi dan logistik</h3><p>Simulasi manajemen risiko strategis dengan studi kasus Nusantara Tech &amp; Logistics.</p><a href="https://sites.google.com/view/simulasi-manajemen-risiko-stra/full-page-embed" target="_blank" rel="noopener">Buka simulasi</a></div>
+  </div>
+</div></section>
+
+<section class="support"><div class="wrap">
+  <h2>Dukung kajian independen ini</h2>
+  <p style="margin-bottom:22px">Jika tulisan dan alat di sini bermanfaat, Anda bisa memberi dukungan sukarela.</p>
+  <a class="btn" href="https://saweria.co/oktapraatama" target="_blank" rel="noopener">Dukung lewat Saweria</a>
+</div></section>
+
+<footer id="kontak"><div class="wrap">
+  <h2>Mari berdiskusi</h2>
+  <p>Terbuka untuk diskusi dan kolaborasi. <a href="https://www.linkedin.com/in/okta-pratama-12545391/">Kirim pesan lewat LinkedIn</a></p>
+  <p style="margin-top:32px">© 2026 Okta Pratama. Pandangan di situs ini bersifat pribadi dan tidak mewakili institusi mana pun.</p>
+</div></footer>
+<script>
+const D=[
+ ['Margin daya Jawa–Bali 2028 (%)',[['Baseline RUPTL',35.7],['Fuel stress',28],['Capacity & load stress',23.2],['Compound stress',15.9]],'Skenario hipotetis, bukan proyeksi pemadaman.'],
+ ['Produksi LNG Indonesia (juta ton)',[['2021',14.71],['2022',14.99],['2023',16.06],['2024',17.34],['2025',17.44]],'Sumber: Ditjen Migas, LAKIN 2025.'],
+ ['Akhir kontrak PLTU IPP yang dirinci (GW)',[['s.d. 2030',1.22],['2031–2040',.56],['2041–2045',5.86],['2046–2050',11.25],['> 2050',2.6]],'Sumber: LK PLN 2025; pengelompokan penulis.']];
+const btn=document.querySelectorAll('[data-k]');
+function show(k){
+  const [t,r,n]=D[k],m=Math.max(...r.map(x=>x[1]));
+  document.getElementById('chart').innerHTML='<h3>'+t+'</h3>'+r.map(([l,v])=>`<div class="bar">${l}: <b>${v.toLocaleString('id-ID')}</b><i style="width:${v/m*100}%"></i></div>`).join('')+'<p>'+n+'</p>';
+  btn.forEach((b,i)=>b.setAttribute('aria-pressed',i==k));
+}
+btn.forEach(b=>b.onclick=()=>show(+b.dataset.k));show(0);
+</script>
 </body>
 </html>
