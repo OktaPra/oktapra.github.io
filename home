@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Okta Pratama</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+    h1 { margin-bottom: 0; color: #0b4f6c; }
+  </style>
+</head>
+<body>
+  <h1>Okta Pratama</h1>
+  <p><strong>Energy Risk &amp; Strategy</strong></p>
+
+  <h2>Tentang</h2>
+  <p>Praktisi manajemen risiko dengan minat pada ketahanan energi, strategi, dan inovasi.</p>
+
+  <h2>Keahlian</h2>
+  <ul>
+    <li>Manajemen risiko dan pemodelan</li>
+    <li>Analisis skenario dan simulasi Monte Carlo</li>
+    <li>Strategi dan ketahanan energi</li>
+  </ul>
+
+  <h2>Kontak</h2>
+  <p><a href="https://www.linkedin.com/in/okta-pratama-12545391/">LinkedIn</a></p>
+</body>
+</html>
